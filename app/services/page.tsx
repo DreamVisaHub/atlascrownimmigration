@@ -14,7 +14,7 @@ export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-white">
       <Navbar />
-      
+
       {/* Page Header Banner */}
       <section className="bg-gradient-to-r from-blue-950 via-slate-900 to-slate-950 text-white py-24 relative overflow-hidden">
         <div className="absolute inset-0 opacity-25">
@@ -42,7 +42,7 @@ export default function ServicesPage() {
       {/* Detailed Category Breakdowns */}
       <section className="py-24 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16">
             <span className="text-xs uppercase tracking-widest font-bold px-3 py-1 bg-amber-500/10 text-amber-700 rounded-full border border-amber-500/20">
               In-Depth Breakdown
@@ -53,7 +53,7 @@ export default function ServicesPage() {
           </div>
 
           <div className="space-y-12">
-            
+
             {/* Study Visa */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-8 sm:p-12 rounded-3xl shadow-md border border-slate-200">
               <div className="lg:col-span-5 space-y-4">
@@ -73,10 +73,9 @@ export default function ServicesPage() {
               </div>
               <div className="lg:col-span-7 relative h-80 rounded-2xl overflow-hidden shadow-lg">
                 <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1000&auto=format&fit=crop"
-                  alt="Students Collaborating in Library"
+                  src="/study-visa.webp"
+                  alt="Students Collaborating on Study Visa Admissions"
                   className="w-full h-full object-cover"
-                  referrerPolicy="no-referrer"
                 />
               </div>
             </div>
@@ -127,10 +126,9 @@ export default function ServicesPage() {
               </div>
               <div className="lg:col-span-7 relative h-80 rounded-2xl overflow-hidden shadow-lg">
                 <img
-                  src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000&auto=format&fit=crop"
-                  alt="Executive Corporate Office Meeting"
+                  src="/work-permit.jpg"
+                  alt="Canada Visa Application Form and Passport"
                   className="w-full h-full object-cover"
-                  referrerPolicy="no-referrer"
                 />
               </div>
             </div>
